@@ -10,6 +10,9 @@ My own build of 5.15.167, based on subhu2008's tree.
 - NoMount
 - Baseband-guard
 - works with Droidspaces and USB Arsenal
+- BBRV3
+- NTSYNC
+- wireguard 
 
 ## Thanks to
 - [subhu2008](https://github.com/subhu2008/android_kernel_samsung_m145f) for the base repo
