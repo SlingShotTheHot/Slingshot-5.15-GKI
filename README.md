@@ -1,26 +1,21 @@
-M-145F kernel based on samsung source compiled in github codespaces using Clang 14.0.7
+# Slingshot Kernel for A05s / M14 4G
 
-==========================================
+My own build of 5.15.167, based on subhu2008's tree.
 
-first of all I'm not responsible for any bricked device as if i remember right unlocking your bootloader already means you agree to take the risk flashing and editing core system partitions and files in your phone
+**Flash it at your own risk.** Keep your stock boot.img somewhere safe. If your phone bootloops, flash that back.
 
-==========================================
-
-what's in the kernel?
-- 5.15.167 for the A05s/M14 4G
-- Baka su kernel based root
-- No mount VFS metamodule
-- droidspaces/ usb arsenal
+## What you get
+- BakaSU root
 - SuSFS 2.4.0
+- NoMount
+- Baseband-guard
+- works with Droidspaces and USB Arsenal
 
-==========================================
-
-Credits:
-- [subhu2008](https://github.com/subhu2008/android_kernel_samsung_m145f) (Base M145F kernel repo)
-- Samsung Open Source
-- [BakaSU](https://github.com)
-- [NoMount VFS](https://github.com)
-- [Droidspaces](https://github.com)
-- [SuSFS](https://gitlab.com)
-
-
+## Thanks to
+- [subhu2008](https://github.com/subhu2008/android_kernel_samsung_m145f) for the base repo
+- [Samsung](https://opensource.samsung.com) for the source
+- [BakaSU](https://github.com/Baka-SU/BakaSU)
+- [NoMount](https://github.com/maxsteeel/nomount)
+- [Baseband-guard](https://github.com/vc-teahouse/Baseband-guard)
+- [ravindu644](https://github.com/ravindu644) for [Droidspaces](https://github.com/ravindu644/Droidspaces-OSS) and [USB Arsenal](https://github.com/ravindu644/USB-Arsenal)
+- [simonpunk](https://gitlab.com/simonpunk/susfs4ksu) for SuSFS, and [sidex15](https://github.com/sidex15/susfs4ksu-module) for the module
